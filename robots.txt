@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dishwasher-repair-naples.vercel.app/sitemap.xml
+Sitemap: https://diswasherwasherrepaircom.vercel.app/sitemap.xml
