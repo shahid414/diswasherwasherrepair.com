@@ -70,7 +70,7 @@ h2{font-size:1.65rem;font-weight:800;color:var(--navy);margin-bottom:.8rem}
 .card p{color:var(--muted);font-size:.93rem}
 .card .more{color:var(--sky-d);font-weight:700;font-size:.9rem;margin-top:.6rem;display:inline-block}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
-.split img{width:100%;border-radius:var(--r);display:block}
+.split img{width:100%;height:100%;max-height:400px;object-fit:cover;border-radius:var(--r);display:block}
 .checks{list-style:none;margin-top:1rem}
 .checks li{padding:.35rem 0 .35rem 1.7rem;position:relative}
 .checks li::before{content:'✓';position:absolute;left:0;color:var(--sky-d);font-weight:800}
@@ -98,6 +98,11 @@ h2{font-size:1.65rem;font-weight:800;color:var(--navy);margin-bottom:.8rem}
 .footer .brand{color:#fff;margin-bottom:.7rem}
 .footer p{font-size:.92rem}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding:1rem 0;font-size:.85rem;text-align:center;color:#9db4c8}
+.zip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem;margin-top:1rem}
+.zip-chip{background:#fff;border:1px solid var(--border);border-radius:10px;padding:.7rem .5rem;text-align:center}
+.zip-chip strong{display:block;color:var(--navy);font-size:1.02rem}
+.zip-chip span{font-size:.78rem;color:var(--muted)}
+@media(max-width:760px){.zip-grid{grid-template-columns:repeat(2,1fr)}}
 .callbar{display:none;position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--border);padding:.6rem 1rem;z-index:200;box-shadow:0 -2px 12px rgba(17,35,55,.1)}
 .callbar a{display:block;text-align:center;background:var(--sky);color:#fff;font-weight:800;padding:.85rem;border-radius:9px;text-decoration:none}
 @media(max-width:900px){.grid3{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}}
@@ -113,6 +118,7 @@ h2{font-size:1.65rem;font-weight:800;color:var(--navy);margin-bottom:.8rem}
 <li class="has-drop"><button type="button">Services ▾</button><div class="drop"><a href="/dishwasher-not-draining-repair.html">Dishwasher Not Draining Repair</a><a href="/dishwasher-not-cleaning-repair.html">Dishwasher Not Cleaning Repair</a><a href="/dishwasher-leaking-repair.html">Dishwasher Leaking Repair</a><a href="/dishwasher-wont-start-repair.html">Dishwasher Won’t Start Repair</a><a href="/dishwasher-door-repair.html">Dishwasher Door Repair</a></div></li>
 <li class="has-drop"><button type="button">Locations ▾</button><div class="drop"><a href="/dishwasher-repair-naples-fl.html">Dishwasher Repair in Naples</a><a href="/dishwasher-repair-marco-island-fl.html">Dishwasher Repair in Marco Island</a><a href="/dishwasher-repair-bonita-springs-fl.html">Dishwasher Repair in Bonita Springs</a><a href="/dishwasher-repair-estero-fl.html">Dishwasher Repair in Estero</a><a href="/dishwasher-repair-golden-gate-fl.html">Dishwasher Repair in Golden Gate</a></div></li>
 <li><a href="/blog.html" class="active">Blog</a></li>
+<li><a href="/about.html">About</a></li>
 <li><a href="/contact.html">Contact</a></li>
 <li><a class="btn-call" href="tel:+12395550100">📞 (239) 555-0100</a></li>
 </ul>
@@ -121,7 +127,7 @@ h2{font-size:1.65rem;font-weight:800;color:var(--navy);margin-bottom:.8rem}
 <nav class="mobile-menu" id="mm">
 <a href="/">Home</a><a>Services</a><div class="sub"><a href="/dishwasher-not-draining-repair.html">Dishwasher Not Draining Repair</a><a href="/dishwasher-not-cleaning-repair.html">Dishwasher Not Cleaning Repair</a><a href="/dishwasher-leaking-repair.html">Dishwasher Leaking Repair</a><a href="/dishwasher-wont-start-repair.html">Dishwasher Won’t Start Repair</a><a href="/dishwasher-door-repair.html">Dishwasher Door Repair</a></div>
 <a>Locations</a><div class="sub"><a href="/dishwasher-repair-naples-fl.html">Dishwasher Repair in Naples</a><a href="/dishwasher-repair-marco-island-fl.html">Dishwasher Repair in Marco Island</a><a href="/dishwasher-repair-bonita-springs-fl.html">Dishwasher Repair in Bonita Springs</a><a href="/dishwasher-repair-estero-fl.html">Dishwasher Repair in Estero</a><a href="/dishwasher-repair-golden-gate-fl.html">Dishwasher Repair in Golden Gate</a></div>
-<a href="/blog.html">Blog</a><a href="/contact.html">Contact</a>
+<a href="/blog.html">Blog</a><a href="/about.html">About</a><a href="/contact.html">Contact</a>
 <a href="tel:+12395550100">📞 Call (239) 555-0100</a>
 </nav></header>
 
